@@ -1,7 +1,5 @@
-
-<!-- HEADER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:080F20,45:142B4D,100:294B73&height=240&section=header&text=Ya%C4%9Fmur&fontSize=64&fontColor=FFFFFF&fontAlignY=40&desc=SOFTWARE%20DEVELOPER%20%20%E2%80%A2%20%20COMPUTER%20ENGINEERING&descSize=12&descColor=C9DDF7&descAlignY=63" width="100%" />
+  <img src="assets/header.svg" width="100%" alt="Yağmur — Software Developer" />
 </p>
 
 <p align="center">
@@ -10,122 +8,117 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/yagmurcan0">
-    <img src="https://img.shields.io/badge/LINKEDIN-172F50?style=flat-square&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-172F50?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" />
   </a>
-  &nbsp;
   <a href="https://github.com/0yagmur0">
-    <img src="https://img.shields.io/badge/GITHUB-172F50?style=flat-square&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-172F50?style=for-the-badge&logo=github&logoColor=FFFFFF" />
   </a>
 </p>
 
-<br>
+<p align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</p>
 
-<!-- ABOUT -->
-## 01 / ABOUT
+## about
 
-<table>
-<tr>
-<td width="58%" valign="top">
+<p align="center">
+  <b>interests</b><br><br>
+  <img src="https://img.shields.io/badge/Software_Development-294B73?style=flat-square&labelColor=172F50&color=294B73" />
+  <img src="https://img.shields.io/badge/Backend_Development-294B73?style=flat-square&labelColor=172F50&color=294B73" />
+  <img src="https://img.shields.io/badge/Automation-294B73?style=flat-square&labelColor=172F50&color=294B73" />
+  <img src="https://img.shields.io/badge/Data_Analysis-294B73?style=flat-square&labelColor=172F50&color=294B73" />
+</p>
 
-### A little about me.
-
-I'm a Computer Engineering student interested in building practical software solutions and understanding the systems behind them.
-
-I enjoy exploring different areas of development, solving problems and turning ideas into working projects.
-
-Currently focusing on strengthening my software development skills and expanding my technical knowledge.
-
-</td>
-<td width="42%" valign="top">
-
-### INTERESTS
-
-- Software Development
-- Backend Systems
-- Automation
-- Data Analysis
-
-### CURRENTLY EXPLORING
-
-- Cloud Computing
-- DevOps
-- Cybersecurity
-
-</td>
-</tr>
-</table>
-
-<br>
-
-<!-- TECHNOLOGIES -->
-## 02 / TECHNOLOGIES
-
-### Languages
-
-<p>
+<p align="center">
+  <b>languages</b><br><br>
   <img src="https://skillicons.dev/icons?i=cs,py,mysql&theme=dark" />
 </p>
 
-### Tools & Environment
-
-<p>
-  <img src="https://skillicons.dev/icons?i=dotnet,git,github,vscode,visualstudio,sqlite,docker&theme=dark" />
+<p align="center">
+  <b>exploring</b><br><br>
+  <img src="https://img.shields.io/badge/Cloud_Computing-294B73?style=flat-square&labelColor=172F50&color=294B73" />
+  <img src="https://img.shields.io/badge/DevOps-294B73?style=flat-square&labelColor=172F50&color=294B73" />
+  <img src="https://img.shields.io/badge/Cybersecurity-294B73?style=flat-square&labelColor=172F50&color=294B73" />
 </p>
 
-<br>
+<p align="center">
+  Interested in building practical software solutions, solving problems and exploring how systems work behind the scenes.
+</p>
 
-<!-- PROJECTS -->
-## 03 / SELECTED PROJECTS
+<p align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</p>
 
-A selection of projects, experiments and ideas I've worked on.
+## projects
 
-<br>
+<p align="center">
+  <img src="assets/energy.svg" width="100%" alt="Energy Analysis System" />
+</p>
 
-### 01 — ENERGY ANALYSIS SYSTEM
+**Energy Analysis System**
 
-<sub>COMPETITION PROJECT &nbsp; / &nbsp; SOFTWARE DEVELOPMENT</sub>
+<sub><b>Competition Project</b></sub>
 
-A prototype designed to monitor energy consumption, analyze usage patterns and identify abnormal consumption through data analysis.
+Analyzed energy datasets, identified abnormal consumption patterns, extracted actionable insights and developed automation scripts for reporting and optimization.
 
-**Focus areas**
+<p>
+  <img src="https://img.shields.io/badge/C%23-294B73?style=flat-square&labelColor=172F50" />
+  <img src="https://img.shields.io/badge/Data_Analysis-294B73?style=flat-square&labelColor=172F50" />
+  <img src="https://img.shields.io/badge/Automation-294B73?style=flat-square&labelColor=172F50" />
+</p>
 
-`C#` &nbsp; `Data Analysis` &nbsp; `Automation`
+<p align="center">
+  <img src="assets/error.svg" width="100%" alt="Error Detection & Response System" />
+</p>
 
----
+**Error Detection & Response System**
 
-### 02 — ERROR DETECTION & RESPONSE SYSTEM
+<sub><b>Competition Project</b></sub>
 
-<sub>SOFTWARE DEVELOPMENT &nbsp; / &nbsp; PYTHON</sub>
+A Python-based system designed to automatically detect, log and respond to backend errors. Combines monitoring, automation and data handling.
 
-A Python-based system exploring automated backend error detection, logging and response workflows, with a focus on monitoring and data handling.
+<p>
+  <img src="https://img.shields.io/badge/Python-294B73?style=flat-square&labelColor=172F50" />
+  <img src="https://img.shields.io/badge/Monitoring-294B73?style=flat-square&labelColor=172F50" />
+  <img src="https://img.shields.io/badge/Automation-294B73?style=flat-square&labelColor=172F50" />
+</p>
 
-**Focus areas**
+<p align="center">
+  <img src="assets/glass.svg" width="100%" alt="AI Glass Quality Inspection" />
+</p>
 
-`Python` &nbsp; `Monitoring` &nbsp; `Automation`
+**AI Glass Quality Inspection**
 
----
+<sub><b>Research & Development</b></sub>
 
-### 03 — AI GLASS QUALITY INSPECTION
+A team project exploring AI-powered glass defect detection using GAN-based approaches, real-world data and multiple imaging technologies.
 
-<sub>TEAM PROJECT &nbsp; / &nbsp; RESEARCH & DEVELOPMENT</sub>
+<p>
+  <img src="https://img.shields.io/badge/AI-294B73?style=flat-square&labelColor=172F50" />
+  <img src="https://img.shields.io/badge/GAN-294B73?style=flat-square&labelColor=172F50" />
+  <img src="https://img.shields.io/badge/Computer_Vision-294B73?style=flat-square&labelColor=172F50" />
+</p>
 
-A team project exploring AI-assisted glass defect detection using GAN-based approaches, image processing and multiple imaging technologies.
-
-**Focus areas**
-
-`AI` &nbsp; `GAN` &nbsp; `Computer Vision`
-
-<br>
+<p align="center">
+  <img src="assets/more-projects.svg" width="100%" alt="More Projects" />
+</p>
 
 <p align="center">
   <a href="https://github.com/0yagmur0?tab=repositories">
-    <img src="https://img.shields.io/badge/VIEW_ALL_PROJECTS-294B73?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/Explore_Repositories-294B73?style=for-the-badge&logo=github&logoColor=FFFFFF" />
   </a>
 </p>
 
-<br>
-
-<!-- FOOTER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:294B73,50:142B4D,100:080F20&height=100&section=footer" width="100%" />
+  <img src="assets/divider.svg" width="100%" alt="" />
+</p>
+
+## tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,py,dotnet,mysql,sqlite,git,github,vscode,visualstudio&perline=5&theme=dark" />
+</p>
+
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="" />
 </p>
