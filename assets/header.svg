@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390">
+<defs>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#31517B" stroke-width="1" opacity=".24"/></pattern>
+ <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#7197C7" opacity=".25"/></pattern>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080F20"/><stop offset=".55" stop-color="#142B4D"/><stop offset="1" stop-color="#203E68"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<rect width="1000" height="390" rx="18" fill="url(#bg)"/><rect width="1000" height="390" rx="18" fill="url(#grid)"/><rect width="1000" height="390" rx="18" fill="url(#dots)"/>
+<!-- pixel stars -->
+<g fill="#DCEBFF"><path d="M70 95h8v8h-8zM74 87h8v8h-8zM78 95h8v8h-8zM74 103h8v8h-8z"/><path d="M900 72h8v8h-8zM904 64h8v8h-8zM908 72h8v8h-8zM904 80h8v8h-8z"/><path d="M840 280h6v6h-6zM843 274h6v6h-6zM846 280h6v6h-6z"/></g>
+<g fill="#83B8F4" opacity=".85"><rect x="130" y="52" width="10" height="10"/><rect x="140" y="42" width="10" height="10"/><rect x="150" y="52" width="10" height="10"/><rect x="860" y="120" width="8" height="8"/><rect x="868" y="112" width="8" height="8"/><rect x="876" y="120" width="8" height="8"/></g>
+<!-- pixel clouds -->
+<g fill="#789DD0"><rect x="710" y="52" width="36" height="12"/><rect x="722" y="40" width="30" height="12"/><rect x="744" y="52" width="30" height="12"/><rect x="756" y="64" width="30" height="8"/><rect x="690" y="64" width="32" height="8"/></g>
+<g fill="#A8C9F2"><rect x="722" y="40" width="18" height="7"/><rect x="746" y="52" width="14" height="7"/><rect x="690" y="64" width="18" height="5"/></g>
+<!-- game frame -->
+<rect x="72" y="92" width="856" height="230" rx="18" fill="#080D19" stroke="#70B7F4" stroke-width="3"/>
+<rect x="80" y="100" width="840" height="214" rx="12" stroke="#315B8D" stroke-width="1.5" stroke-dasharray="5 7"/>
+<text x="100" y="65" fill="#9DC8F4" font-family="monospace" font-size="13" letter-spacing="2">XP: UI/UX LEVEL 03</text>
+<text x="900" y="65" text-anchor="end" fill="#9DC8F4" font-family="monospace" font-size="13" letter-spacing="2">♥ PLAYER 01</text>
+<text x="500" y="157" text-anchor="middle" fill="#DCEBFF" font-family="monospace" font-size="18" letter-spacing="5">WELCOME TO</text>
+<text x="500" y="224" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="58" font-weight="bold" letter-spacing="2">YAĞMUR</text>
+<text x="500" y="257" text-anchor="middle" fill="#9CC8F5" font-family="monospace" font-size="17" letter-spacing="4">SOFTWARE DEVELOPER</text>
+<rect x="424" y="275" width="152" height="30" rx="5" fill="#315B8D" stroke="#B8D8FF" stroke-width="1.5"/>
+<text x="500" y="295" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="13" letter-spacing="2">START</text>
+<!-- pixel hills/platform -->
+<path d="M0 350h1000v40H0z" fill="#142B4D"/><path d="M0 350h1000" stroke="#83B8F4" stroke-width="5"/>
+<path d="M0 362h1000M0 378h1000" stroke="#315B8D" stroke-width="3" stroke-dasharray="12 7"/>
+<!-- tiny pixel character -->
+<g transform="translate(125 290)">
+ <rect x="18" y="0" width="30" height="10" fill="#6F91BE"/><rect x="10" y="10" width="46" height="30" fill="#C5DDF8"/>
+ <rect x="18" y="16" width="7" height="7" fill="#142B4D"/><rect x="42" y="16" width="7" height="7" fill="#142B4D"/>
+ <rect x="25" y="29" width="16" height="5" fill="#315B8D"/><rect x="10" y="40" width="15" height="12" fill="#789DD0"/><rect x="42" y="40" width="15" height="12" fill="#789DD0"/>
+</g>
+<!-- tiny tree -->
+<g transform="translate(830 275)"><rect x="30" y="38" width="13" height="37" fill="#789DD0"/><rect x="12" y="16" width="22" height="22" fill="#315B8D"/><rect x="32" y="0" width="27" height="27" fill="#477EB7"/><rect x="55" y="17" width="22" height="22" fill="#315B8D"/><rect x="30" y="23" width="25" height="23" fill="#6EA8E2"/><rect x="23" y="8" width="12" height="12" fill="#9CC8F5"/></g>
+</svg>
